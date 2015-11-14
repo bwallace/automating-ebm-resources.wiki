@@ -1,0 +1,1 @@
+This Wiki is mean to curate pointers to software, papers and tools relevant to automating evidence synthesis. 

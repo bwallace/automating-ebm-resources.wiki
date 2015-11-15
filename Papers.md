@@ -1,5 +1,10 @@
 
 ## Review papers
+
+Altman, Douglas G. "Making research articles fit for purpose: structured reporting of key methods and findings." Journal articles that report research findings are cur 23 (2015): 24 [http://www.biomedcentral.com/content/pdf/s13063-015-0575-7.pdf](http://www.biomedcentral.com/content/pdf/s13063-015-0575-7.pdf). 
+
+O’Mara-Eves, Alison, et al. "Using text mining for study identification in systematic reviews: a systematic review of current approaches." Systematic reviews 4.1 (2015): 5. [http://www.biomedcentral.com/content/pdf/2046-4053-4-5.pdf](http://www.biomedcentral.com/content/pdf/2046-4053-4-5.pdf). 
+
 Guy Tsafnat, Adam Dunn, Paul Glasziou and Enrico Coiera. "The automation of systematic reviews." BMJ 346 (2013): f139. [http://www.bmj.com/content/346/bmj.f139](http://www.bmj.com/content/346/bmj.f139)
 
 
@@ -8,7 +13,11 @@ Guy Tsafnat, Adam Dunn, Paul Glasziou and Enrico Coiera. "The automation of syst
 ### Citation Screening 
 
 
-### Data Extraction 
+### Data Extraction, Sentence Classification and Related
+
+Iain J. Marshall, Joël Kuiper, and Byron C. Wallace. "RobotReviewer: Evaluation of a System for Automatically Assessing Bias in Clinical Trials". Journal of the American Medical Informatics Association (JAMIA). [http://jamia.oxfordjournals.org/content/early/2015/06/22/jamia.ocv044](http://jamia.oxfordjournals.org/content/early/2015/06/22/jamia.ocv044). 
+
+Iain J. Marshall, Joël Kuiper, and Byron C. Wallace. "Automating risk of bias assessment for clinical trials." Proceedings of the 5th ACM Conference on Bioinformatics, Computational Biology, and Health Informatics. ACM, 2014.[https://kclpure.kcl.ac.uk/portal/files/28954780/acmbcb2014_final_2.pdf](https://kclpure.kcl.ac.uk/portal/files/28954780/acmbcb2014_final_2.pdf).
 
 Trenta, Antonio, Anthony Hunter, and Sebastian Riedel. "Extraction of evidence tables from abstracts of randomized clinical trials using a maximum entropy classifier and global constraints." arXiv preprint arXiv:1509.05209 (2015). [http://arxiv.org/pdf/1509.05209.pdf](http://arxiv.org/pdf/1509.05209.pdf)
 
@@ -23,6 +32,20 @@ Rodney L. Summerscales, Shlomo Argamon, Shangda Bai, Jordan Hupert, Alan Schwart
 Summerscales, Rodney L. Automatic summarization of clinical abstracts for evidence-based medicine. Diss. Illinois Institute of Technology, 2013. [http://www.andrews.edu/~summersc/summerscales_phdthesis2013.pdf](http://www.andrews.edu/~summersc/summerscales_phdthesis2013.pdf)
 
 Boudin, Florian, et al. "Combining classifiers for robust PICO element detection." BMC medical informatics and decision making 10.1 (2010): 29. [http://www.biomedcentral.com/1472-6947/10/29/](http://www.biomedcentral.com/1472-6947/10/29/)
+
+Huang, Ke-Chun, et al. "Classification of PICO elements by text features systematically extracted from PubMed abstracts." Granular Computing (GrC), 2011 IEEE International Conference on. IEEE, 2011 [http://ieeexplore.ieee.org/xpl/articleDetails.jsp?arnumber=6122608](http://ieeexplore.ieee.org/xpl/articleDetails.jsp?arnumber=6122608)
+
+Kim, Su N., et al. "Automatic classification of sentences to support Evidence Based Medicine." BMC bioinformatics 12.Suppl 2 (2011): S5. [http://www.biomedcentral.com/1471-2105/12/S2/S5](http://www.biomedcentral.com/1471-2105/12/S2/S5).
+
+Zhao, Jin, Praveen Bysani, and Min-Yen Kan. "Exploiting classification correlations for the extraction of evidence-based practice information." AMIA Annual Symposium Proceedings. Vol. 2012. American Medical Informatics Association, 2012. [http://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.299.6985](http://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.299.6985).
+
+Verbeke, Mathias, et al. "A statistical relational learning approach to identifying evidence based medicine categories." Proceedings of the 2012 Joint Conference on Empirical Methods in Natural Language Processing and Computational Natural Language Learning. Association for Computational Linguistics, 2012.[http://www.aclweb.org/anthology/D12-1053](http://www.aclweb.org/anthology/D12-1053)
+
+Huang, Ke-Chun, et al. "Classification of PICO elements by text features systematically extracted from PubMed abstracts." Granular Computing (GrC), 2011 IEEE International Conference on. IEEE, 2011. [http://dx.doi.org/10.1016/j.jbi.2013.07.009](http://dx.doi.org/10.1016/j.jbi.2013.07.009). 
+
+Hassanzadeh, Hamed, Tudor Groza, and Jane Hunter. "Identifying scientific artefacts in biomedical literature: The Evidence Based Medicine use case." Journal of biomedical informatics 49 (2014): 159-170. [http://dx.doi.org/10.1016/j.jbi.2014.02.006](http://dx.doi.org/10.1016/j.jbi.2014.02.006).
+
+Xu, Rong, et al. "Investigation of unsupervised pattern learning techniques for bootstrap construction of a medical treatment lexicon." Proceedings of the workshop on current trends in biomedical natural language processing. Association for Computational Linguistics, 2009. [http://www.aclweb.org/anthology/W/W09/W09-1308.pdf](http://www.aclweb.org/anthology/W/W09/W09-1308.pdf). 
 
 ### Question Answering
 

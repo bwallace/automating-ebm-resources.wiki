@@ -1,18 +1,36 @@
 
-## Review papers
+## Review papers and editorials
 
 Altman, Douglas G. "Making research articles fit for purpose: structured reporting of key methods and findings." Journal articles that report research findings are cur 23 (2015): 24 [http://www.biomedcentral.com/content/pdf/s13063-015-0575-7.pdf](http://www.biomedcentral.com/content/pdf/s13063-015-0575-7.pdf). 
 
 O’Mara-Eves, Alison, et al. "Using text mining for study identification in systematic reviews: a systematic review of current approaches." Systematic reviews 4.1 (2015): 5. [http://www.biomedcentral.com/content/pdf/2046-4053-4-5.pdf](http://www.biomedcentral.com/content/pdf/2046-4053-4-5.pdf). 
 
+Jonnalagadda, Siddhartha R., Pawan Goyal, and Mark D. Huffman. "Automating data extraction in systematic reviews: a systematic review." Systematic reviews 4.1 (2015): 78. [http://www.biomedcentral.com/content/pdf/s13643-015-0066-7.pdf](http://www.biomedcentral.com/content/pdf/s13643-015-0066-7.pdf).
+
 Guy Tsafnat, Adam Dunn, Paul Glasziou and Enrico Coiera. "The automation of systematic reviews." BMJ 346 (2013): f139. [http://www.bmj.com/content/346/bmj.f139](http://www.bmj.com/content/346/bmj.f139)
+
+Byron C. Wallace, Issa J Dahabreh, Christopher H Schmid, Joseph Lau and Thomas A Trikalinos "Modernizing the systematic review process to inform comparative effectiveness: tools and methods." Journal of comparative effectiveness research 2.3 (2013): 273-282. [http://byron.ischool.utexas.edu/static/articles/Wallace-et-al-JCER-2013.pdf](http://byron.ischool.utexas.edu/static/articles/Wallace-et-al-JCER-2013.pdf)
+
+Thomas, James, John McNaught, and Sophia Ananiadou. "Applications of text mining within systematic reviews." Research Synthesis Methods 2.1 (2011): 1-14. [http://psych.colorado.edu/~willcutt/pdfs/thomas_2011.pdf](http://psych.colorado.edu/~willcutt/pdfs/thomas_2011.pdf). 
 
 
 ## Primary literature
 
 ### Citation Screening 
 
+Cohen, Aaron M., et al. "Reducing workload in systematic review preparation using automated citation classification." Journal of the American Medical Informatics Association 13.2 (2006): 206-219. [http://www.ncbi.nlm.nih.gov/pmc/articles/PMC1447545/](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC1447545/). 
 
+Wallace, Byron C., et al. "Semi-automated screening of biomedical citations for systematic reviews." BMC bioinformatics 11.1 (2010): 55. [http://www.biomedcentral.com/1471-2105/11/55/](http://www.biomedcentral.com/1471-2105/11/55/).
+
+Wallace, B. C., Small, K., Brodley, C. E. and Trikalinos, T. A. (2010, July). Active learning for biomedical citation screening. In Proceedings of the 16th ACM SIGKDD international conference on Knowledge discovery and data mining (pp. 173-182). ACM. [http://users.cis.fiu.edu/~lzhen001/activities/KDD_USB_key_2010/docs/p173.pdf](http://users.cis.fiu.edu/~lzhen001/activities/KDD_USB_key_2010/docs/p173.pdf). 
+
+Wallace, B. C., Small, K., Brodley, C. E., & Trikalinos, T. A. (2011, January). Who Should Label What? Instance Allocation in Multiple Expert Active Learning. In SDM (pp. 176-187). [http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.231.4079&rep=rep1&type=pdf](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.231.4079&rep=rep1&type=pdf). 
+
+Wallace, B. C., Small, K., Brodley, C. E., Lau, J., & Trikalinos, T. A. (2012, January). Deploying an interactive machine learning system in an evidence-based practice center: abstrackr. In Proceedings of the 2nd ACM SIGHIT International Health Informatics Symposium (pp. 819-824). ACM. [http://www.brown.edu/academics/public-health/research/evidence-based-medicine/sites/brown.edu.academics.public-health.research.evidence-based-medicine/files/uploads/wallace_ihi_2011_preprint.pdf](http://www.brown.edu/academics/public-health/research/evidence-based-medicine/sites/brown.edu.academics.public-health.research.evidence-based-medicine/files/uploads/wallace_ihi_2011_preprint.pdf). 
+
+Wallace, B. C., Small, K., Brodley, C. E., Lau, J., Schmid, C. H., Bertram, L., ... & Trikalinos, T. A. (2012). Toward modernizing the systematic review pipeline in genetics: efficient updating via data mining. Genetics in medicine, 14(7), 663-669. [http://www.nature.com/gim/journal/v14/n7/full/gim20127a.html](http://www.nature.com/gim/journal/v14/n7/full/gim20127a.html). 
+
+Shemilt, I., Simon, A., Hollands, G. J., Marteau, T. M., Ogilvie, D., O'Mara‐Eves, A., ... & Thomas, J. (2014). Pinpointing needles in giant haystacks: use of text mining to reduce impractical screening workload in extremely large scoping reviews. Research Synthesis Methods, 5(1), 31-49. [http://onlinelibrary.wiley.com/doi/10.1002/jrsm.1093/full](http://onlinelibrary.wiley.com/doi/10.1002/jrsm.1093/full).
 ### Data Extraction, Sentence Classification and Related
 
 Iain J. Marshall, Joël Kuiper, and Byron C. Wallace. "RobotReviewer: Evaluation of a System for Automatically Assessing Bias in Clinical Trials". Journal of the American Medical Informatics Association (JAMIA). [http://jamia.oxfordjournals.org/content/early/2015/06/22/jamia.ocv044](http://jamia.oxfordjournals.org/content/early/2015/06/22/jamia.ocv044). 

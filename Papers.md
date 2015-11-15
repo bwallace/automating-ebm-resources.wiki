@@ -1,22 +1,23 @@
 
 ## Review papers and editorials
 
-Altman, Douglas G. "Making research articles fit for purpose: structured reporting of key methods and findings." Journal articles that report research findings are cur 23 (2015): 24 [http://www.biomedcentral.com/content/pdf/s13063-015-0575-7.pdf](http://www.biomedcentral.com/content/pdf/s13063-015-0575-7.pdf). 
+Cohen, A. M., Adams, C. E., Davis, J. M., Yu, C., Yu, P. S., Meng, W., ... & Smalheiser, N. R. (2010, November). Evidence-based medicine, the essential role of systematic reviews, and the need for automated text mining tools. In Proceedings of the 1st ACM international health informatics symposium (pp. 376-380). ACM. [http://www.cs.binghamton.edu/~meng/pub.d/p376-cohen.pdf](http://www.cs.binghamton.edu/~meng/pub.d/p376-cohen.pdf). 
 
-O’Mara-Eves, Alison, et al. "Using text mining for study identification in systematic reviews: a systematic review of current approaches." Systematic reviews 4.1 (2015): 5. [http://www.biomedcentral.com/content/pdf/2046-4053-4-5.pdf](http://www.biomedcentral.com/content/pdf/2046-4053-4-5.pdf). 
-
-Jonnalagadda, Siddhartha R., Pawan Goyal, and Mark D. Huffman. "Automating data extraction in systematic reviews: a systematic review." Systematic reviews 4.1 (2015): 78. [http://www.biomedcentral.com/content/pdf/s13643-015-0066-7.pdf](http://www.biomedcentral.com/content/pdf/s13643-015-0066-7.pdf).
-
-Elliott, J. H., Turner, T., Clavisi, O., Thomas, J., Higgins, J. P., Mavergames, C., & Gruen, R. L. (2014). Living systematic reviews: an emerging opportunity to narrow the evidence-practice gap. PLoS Med, 11(2), e1001603.
-
-Tsafnat, G., Glasziou, P., Choong, M. K., Dunn, A., Galgani, F., & Coiera, E. (2014). Systematic review automation technologies. Syst Rev, 3(1), 74. [http://www.biomedcentral.com/content/pdf/2046-4053-3-74.pdf](http://www.biomedcentral.com/content/pdf/2046-4053-3-74.pdf).
+Thomas, James, John McNaught, and Sophia Ananiadou. "Applications of text mining within systematic reviews." Research Synthesis Methods 2.1 (2011): 1-14. [http://psych.colorado.edu/~willcutt/pdfs/thomas_2011.pdf](http://psych.colorado.edu/~willcutt/pdfs/thomas_2011.pdf). 
 
 Guy Tsafnat, Adam Dunn, Paul Glasziou and Enrico Coiera. "The automation of systematic reviews." BMJ 346 (2013): f139. [http://www.bmj.com/content/346/bmj.f139](http://www.bmj.com/content/346/bmj.f139)
 
 Byron C. Wallace, Issa J Dahabreh, Christopher H Schmid, Joseph Lau and Thomas A Trikalinos "Modernizing the systematic review process to inform comparative effectiveness: tools and methods." Journal of comparative effectiveness research 2.3 (2013): 273-282. [http://byron.ischool.utexas.edu/static/articles/Wallace-et-al-JCER-2013.pdf](http://byron.ischool.utexas.edu/static/articles/Wallace-et-al-JCER-2013.pdf)
 
-Thomas, James, John McNaught, and Sophia Ananiadou. "Applications of text mining within systematic reviews." Research Synthesis Methods 2.1 (2011): 1-14. [http://psych.colorado.edu/~willcutt/pdfs/thomas_2011.pdf](http://psych.colorado.edu/~willcutt/pdfs/thomas_2011.pdf). 
+Elliott, J. H., Turner, T., Clavisi, O., Thomas, J., Higgins, J. P., Mavergames, C., & Gruen, R. L. (2014). Living systematic reviews: an emerging opportunity to narrow the evidence-practice gap. PLoS Med, 11(2), e1001603.
 
+Tsafnat, G., Glasziou, P., Choong, M. K., Dunn, A., Galgani, F., & Coiera, E. (2014). Systematic review automation technologies. Syst Rev, 3(1), 74. [http://www.biomedcentral.com/content/pdf/2046-4053-3-74.pdf](http://www.biomedcentral.com/content/pdf/2046-4053-3-74.pdf).
+
+Altman, Douglas G. "Making research articles fit for purpose: structured reporting of key methods and findings." Journal articles that report research findings are cur 23 (2015): 24 [http://www.biomedcentral.com/content/pdf/s13063-015-0575-7.pdf](http://www.biomedcentral.com/content/pdf/s13063-015-0575-7.pdf). 
+
+O’Mara-Eves, Alison, et al. "Using text mining for study identification in systematic reviews: a systematic review of current approaches." Systematic reviews 4.1 (2015): 5. [http://www.biomedcentral.com/content/pdf/2046-4053-4-5.pdf](http://www.biomedcentral.com/content/pdf/2046-4053-4-5.pdf). 
+
+Jonnalagadda, Siddhartha R., Pawan Goyal, and Mark D. Huffman. "Automating data extraction in systematic reviews: a systematic review." Systematic reviews 4.1 (2015): 78. [http://www.biomedcentral.com/content/pdf/s13643-015-0066-7.pdf](http://www.biomedcentral.com/content/pdf/s13643-015-0066-7.pdf).
 
 ## Primary literature
 
@@ -32,6 +33,10 @@ Wallace, B. C., Small, K., Brodley, C. E. and Trikalinos, T. A. (2010, July). Ac
 
 Wallace, B. C., Small, K., Brodley, C. E., & Trikalinos, T. A. (2011, January). Who Should Label What? Instance Allocation in Multiple Expert Active Learning. In SDM (pp. 176-187). [http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.231.4079&rep=rep1&type=pdf](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.231.4079&rep=rep1&type=pdf). 
 
+Bekhuis, Tanja, and Dina Demner-Fushman. "Screening nonrandomized studies for medical systematic reviews: A comparative study of classifiers." Artificial intelligence in medicine 55.3 (2012): 197-207. [http://www.ncbi.nlm.nih.gov/pmc/articles/PMC3393813/](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC3393813/). 
+
+Cohen, Aaron M., Kyle Ambert, and Marian McDonagh. "Studying the potential impact of automated document classification on scheduling a systematic review update." BMC medical informatics and decision making 12.1 (2012): 33. [http://www.ncbi.nlm.nih.gov/pubmed/22515596](http://www.ncbi.nlm.nih.gov/pubmed/22515596). 
+
 Wallace, B. C., Small, K., Brodley, C. E., Lau, J., & Trikalinos, T. A. (2012, January). Deploying an interactive machine learning system in an evidence-based practice center: abstrackr. In Proceedings of the 2nd ACM SIGHIT International Health Informatics Symposium (pp. 819-824). ACM. [http://www.brown.edu/academics/public-health/research/evidence-based-medicine/sites/brown.edu.academics.public-health.research.evidence-based-medicine/files/uploads/wallace_ihi_2011_preprint.pdf](http://www.brown.edu/academics/public-health/research/evidence-based-medicine/sites/brown.edu.academics.public-health.research.evidence-based-medicine/files/uploads/wallace_ihi_2011_preprint.pdf). 
 
 Wallace, B. C., Small, K., Brodley, C. E., Lau, J., Schmid, C. H., Bertram, L., ... & Trikalinos, T. A. (2012). Toward modernizing the systematic review pipeline in genetics: efficient updating via data mining. Genetics in medicine, 14(7), 663-669. [http://www.nature.com/gim/journal/v14/n7/full/gim20127a.html](http://www.nature.com/gim/journal/v14/n7/full/gim20127a.html). 
@@ -42,9 +47,17 @@ Brodley, C. E., Rebbapragada, U., Small, K., & Wallace, B.C. (2012). Challenges 
 
 Byron C. Wallace. 2012. Machine Learning in Health Informatics: Making Better Use of Domain Experts. Ph.D. Dissertation. Tufts University, Medford, MA, USA. Advisor(s) Carla E. Brodley. AAI3541856.
 
+Dalal, S. R., Shekelle, P. G., Hempel, S., Newberry, S. J., Motala, A., & Shetty, K. D. (2012). A pilot study using machine learning and domain knowledge to facilitate comparative effectiveness review updating. Medical Decision Making, 0272989X12457243. [http://www.ncbi.nlm.nih.gov/pubmed/22961102](http://www.ncbi.nlm.nih.gov/pubmed/22961102). 
+
+Smalheiser, N. R., Lin, C., Jia, L., Jiang, Y., Cohen, A. M., Yu, C., ... & Meng, W. (2014). Design and implementation of Metta, a metasearch engine for biomedical literature retrieval intended for systematic reviewers. Health Inform Sci Syst, 2(1). [http://www.hissjournal.com/content/2/1/1](http://www.hissjournal.com/content/2/1/1). 
+
 Jonnalagadda, Siddhartha, and Diana Petitti. "A new iterative method to reduce workload in systematic review process." International journal of computational biology and drug design 6.1-2 (2013): 5-17. [http://www.ncbi.nlm.nih.gov/pmc/articles/PMC3787693/](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC3787693/).
 
 Shemilt, I., Simon, A., Hollands, G. J., Marteau, T. M., Ogilvie, D., O'Mara‐Eves, A., ... & Thomas, J. (2014). Pinpointing needles in giant haystacks: use of text mining to reduce impractical screening workload in extremely large scoping reviews. Research Synthesis Methods, 5(1), 31-49. [http://onlinelibrary.wiley.com/doi/10.1002/jrsm.1093/full](http://onlinelibrary.wiley.com/doi/10.1002/jrsm.1093/full).
+
+Kim, Seunghee, and Jinwook Choi. "An SVM-based high-quality article classifier for systematic reviews." Journal of biomedical informatics 47 (2014): 153-159. [http://www.sciencedirect.com/science/article/pii/S1532046413001573](http://www.sciencedirect.com/science/article/pii/S1532046413001573). 
+
+Madian Khabsa, Ahmed Elmagarmid, Ihab Ilyas, Hossam Hammady and Mourad Ouzzani. Learning to identify relevant studies for systematic reviews using random forest and external information. Machine Learning Journal (MLJ), pp 1--18. DOI: 0.1007/s10994-015-5535-7. [http://link.springer.com/article/10.1007/s10994-015-5535-7](http://link.springer.com/article/10.1007/s10994-015-5535-7). 
 
 Nguyen, An T., Byron C. Wallace, and Matthew Lease. "Combining Crowd and Expert Labels using Decision Theoretic Active Learning." Proceedings of the 3rd AAAI Conference on Human Computation (HCOMP). 2015.[https://www.ischool.utexas.edu/~ml/papers/nguyen-hcomp15.pdf](https://www.ischool.utexas.edu/~ml/papers/nguyen-hcomp15.pdf).
 

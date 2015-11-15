@@ -73,6 +73,8 @@ Iain J. Marshall, Joël Kuiper, and Byron C. Wallace. "RobotReviewer: Evaluation
 
 Iain J. Marshall, Joël Kuiper, and Byron C. Wallace. "Automating risk of bias assessment for clinical trials." Proceedings of the 5th ACM Conference on Bioinformatics, Computational Biology, and Health Informatics. ACM, 2014.[https://kclpure.kcl.ac.uk/portal/files/28954780/acmbcb2014_final_2.pdf](https://kclpure.kcl.ac.uk/portal/files/28954780/acmbcb2014_final_2.pdf).
 
+Kuiper, J., Marshall, I. J., Wallace, B. C., & Swertz, M. A. (2014). Spá: A web-based viewer for text mining in evidence based medicine. In Machine Learning and Knowledge Discovery in Databases (pp. 452-455). Springer Berlin Heidelberg. [http://byron.ischool.utexas.edu/static/articles/spa.pdf](http://byron.ischool.utexas.edu/static/articles/spa.pdf). 
+
 Trenta, Antonio, Anthony Hunter, and Sebastian Riedel. "Extraction of evidence tables from abstracts of randomized clinical trials using a maximum entropy classifier and global constraints." arXiv preprint arXiv:1509.05209 (2015). [http://arxiv.org/pdf/1509.05209.pdf](http://arxiv.org/pdf/1509.05209.pdf)
 
 Hara, Kazuo, and Yuji Matsumoto. "Extracting clinical trial design information from MEDLINE abstracts." New Generation Computing 25.3 (2007): 263-275. [http://dx.doi.org/10.1007/s00354-007-0017-5](http://dx.doi.org/10.1007/s00354-007-0017-5)

@@ -100,3 +100,14 @@ Xu, Rong, et al. "Investigation of unsupervised pattern learning techniques for 
 ### Question Answering
 
 Demner-Fushman, Dina, and Jimmy Lin. "Answering clinical questions with knowledge-based and statistical techniques." Computational Linguistics 33.1 (2007): 63-103. [http://www.aclweb.org/anthology/J/J07/J07-1005.pdf](http://www.aclweb.org/anthology/J/J07/J07-1005.pdf).
+
+### Synthesis 
+
+Bax, L., Yu, L. M., Ikeda, N., Tsuruta, H., & Moons, K. G. (2006). Development and validation of MIX: comprehensive free software for meta-analysis of causal research data. BMC medical research methodology, 6(1), 50. [http://www.biomedcentral.com/1471-2288/6/50/](http://www.biomedcentral.com/1471-2288/6/50/). 
+
+Zamora, J., Abraira, V., Muriel, A., Khan, K., & Coomarasamy, A. (2006). Meta-DiSc: a software for meta-analysis of test accuracy data. BMC medical research methodology, 6(1), 31. [http://www.ncbi.nlm.nih.gov/pmc/articles/PMC1552081/](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC1552081/). 
+
+Wallace, B. C., Schmid, C. H., Lau, J., & Trikalinos, T. A. (2009). Meta-Analyst: software for meta-analysis of binary, continuous and diagnostic data. BMC medical research methodology, 9(1), 80. [http://www.biomedcentral.com/1471-2288/9/80](http://www.biomedcentral.com/1471-2288/9/80). 
+
+Wallace, B. C., Dahabreh, I. J., Trikalinos, T. A., Lau, J., Trow, P., & Schmid, C. H. (2012). Closing the gap between methodologists and end-users: R as a computational back-end. J Stat Softw, 49(5), 1-15. [http://www.jstatsoft.org/v49/i05/paper](http://www.jstatsoft.org/v49/i05/paper). 
+

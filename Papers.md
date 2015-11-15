@@ -33,6 +33,8 @@ Wallace, B. C., Small, K., Brodley, C. E. and Trikalinos, T. A. (2010, July). Ac
 
 Wallace, B. C., Small, K., Brodley, C. E., & Trikalinos, T. A. (2011, January). Who Should Label What? Instance Allocation in Multiple Expert Active Learning. In SDM (pp. 176-187). [http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.231.4079&rep=rep1&type=pdf](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.231.4079&rep=rep1&type=pdf). 
 
+Small, K., Wallace, B.C,, Trikalinos, T., & Brodley, C. E. (2011). The constrained weight space svm: learning with ranked features. In Proceedings of the 28th International Conference on Machine Learning (ICML-11) (pp. 865-872). [http://machinelearning.wustl.edu/mlpapers/paper_files/ICML2011Small_465.pdf](http://machinelearning.wustl.edu/mlpapers/paper_files/ICML2011Small_465.pdf). 
+
 Bekhuis, Tanja, and Dina Demner-Fushman. "Screening nonrandomized studies for medical systematic reviews: A comparative study of classifiers." Artificial intelligence in medicine 55.3 (2012): 197-207. [http://www.ncbi.nlm.nih.gov/pmc/articles/PMC3393813/](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC3393813/). 
 
 Cohen, Aaron M., Kyle Ambert, and Marian McDonagh. "Studying the potential impact of automated document classification on scheduling a systematic review update." BMC medical informatics and decision making 12.1 (2012): 33. [http://www.ncbi.nlm.nih.gov/pubmed/22515596](http://www.ncbi.nlm.nih.gov/pubmed/22515596). 
@@ -52,6 +54,8 @@ Dalal, S. R., Shekelle, P. G., Hempel, S., Newberry, S. J., Motala, A., & Shetty
 Smalheiser, N. R., Lin, C., Jia, L., Jiang, Y., Cohen, A. M., Yu, C., ... & Meng, W. (2014). Design and implementation of Metta, a metasearch engine for biomedical literature retrieval intended for systematic reviewers. Health Inform Sci Syst, 2(1). [http://www.hissjournal.com/content/2/1/1](http://www.hissjournal.com/content/2/1/1). 
 
 Jonnalagadda, Siddhartha, and Diana Petitti. "A new iterative method to reduce workload in systematic review process." International journal of computational biology and drug design 6.1-2 (2013): 5-17. [http://www.ncbi.nlm.nih.gov/pmc/articles/PMC3787693/](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC3787693/).
+
+Miwa, M., Thomas, J., O’Mara-Eves, A., & Ananiadou, S. (2014). Reducing systematic review workload through certainty-based screening. Journal of biomedical informatics, 51, 242-253. [http://www.sciencedirect.com/science/article/pii/S1532046414001439](http://www.sciencedirect.com/science/article/pii/S1532046414001439). 
 
 Shemilt, I., Simon, A., Hollands, G. J., Marteau, T. M., Ogilvie, D., O'Mara‐Eves, A., ... & Thomas, J. (2014). Pinpointing needles in giant haystacks: use of text mining to reduce impractical screening workload in extremely large scoping reviews. Research Synthesis Methods, 5(1), 31-49. [http://onlinelibrary.wiley.com/doi/10.1002/jrsm.1093/full](http://onlinelibrary.wiley.com/doi/10.1002/jrsm.1093/full).
 
@@ -110,4 +114,3 @@ Zamora, J., Abraira, V., Muriel, A., Khan, K., & Coomarasamy, A. (2006). Meta-Di
 Wallace, B. C., Schmid, C. H., Lau, J., & Trikalinos, T. A. (2009). Meta-Analyst: software for meta-analysis of binary, continuous and diagnostic data. BMC medical research methodology, 9(1), 80. [http://www.biomedcentral.com/1471-2288/9/80](http://www.biomedcentral.com/1471-2288/9/80). 
 
 Wallace, B. C., Dahabreh, I. J., Trikalinos, T. A., Lau, J., Trow, P., & Schmid, C. H. (2012). Closing the gap between methodologists and end-users: R as a computational back-end. J Stat Softw, 49(5), 1-15. [http://www.jstatsoft.org/v49/i05/paper](http://www.jstatsoft.org/v49/i05/paper). 
-

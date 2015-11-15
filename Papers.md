@@ -55,6 +55,8 @@ Smalheiser, N. R., Lin, C., Jia, L., Jiang, Y., Cohen, A. M., Yu, C., ... & Meng
 
 Jonnalagadda, Siddhartha, and Diana Petitti. "A new iterative method to reduce workload in systematic review process." International journal of computational biology and drug design 6.1-2 (2013): 5-17. [http://www.ncbi.nlm.nih.gov/pmc/articles/PMC3787693/](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC3787693/).
 
+Byron C. Wallace, Issa J. Dahabreh, Kelly H. Moran, Carla E. Brodley, Thomas A. Trikalinos. Active Literature Discovery for Scoping Evidence Reviews: How Many Needles are There? KDD Workshop on Data Mining for Healthcare (KDD-DMH). 2013. [https://sites.google.com/site/kdd2013dmh/program](https://sites.google.com/site/kdd2013dmh/program). 
+
 Miwa, M., Thomas, J., O’Mara-Eves, A., & Ananiadou, S. (2014). Reducing systematic review workload through certainty-based screening. Journal of biomedical informatics, 51, 242-253. [http://www.sciencedirect.com/science/article/pii/S1532046414001439](http://www.sciencedirect.com/science/article/pii/S1532046414001439). 
 
 Shemilt, I., Simon, A., Hollands, G. J., Marteau, T. M., Ogilvie, D., O'Mara‐Eves, A., ... & Thomas, J. (2014). Pinpointing needles in giant haystacks: use of text mining to reduce impractical screening workload in extremely large scoping reviews. Research Synthesis Methods, 5(1), 31-49. [http://onlinelibrary.wiley.com/doi/10.1002/jrsm.1093/full](http://onlinelibrary.wiley.com/doi/10.1002/jrsm.1093/full).
@@ -103,7 +105,13 @@ Hassanzadeh, Hamed, Tudor Groza, and Jane Hunter. "Identifying scientific artefa
 
 Xu, Rong, et al. "Investigation of unsupervised pattern learning techniques for bootstrap construction of a medical treatment lexicon." Proceedings of the workshop on current trends in biomedical natural language processing. Association for Computational Linguistics, 2009. [http://www.aclweb.org/anthology/W/W09/W09-1308.pdf](http://www.aclweb.org/anthology/W/W09/W09-1308.pdf). 
 
-### Question Answering
+### Question Answering (and Related)
+
+Sarker, Abeed, Diego Mollá, and Cécile Paris. "Automatic evidence quality prediction to support evidence-based decision making." Artificial intelligence in medicine (2015). [http://www.sciencedirect.com/science/article/pii/S093336571500041X](http://www.sciencedirect.com/science/article/pii/S093336571500041X). 
+
+Mollá, Diego, and Maria Elena Santiago-Martinez. "Development of a corpus for evidence based medicine summarisation." (2011). [http://www.researchonline.mq.edu.au/vital/access/services/Download/mq:18117/DS01](http://www.researchonline.mq.edu.au/vital/access/services/Download/mq:18117/DS01).
+
+Huang, Xiaoli, Jimmy Lin, and Dina Demner-Fushman. "Evaluation of PICO as a knowledge representation for clinical questions." AMIA annual symposium proceedings. Vol. 2006. American Medical Informatics Association, 2006. [http://www.ncbi.nlm.nih.gov/pmc/articles/PMC1839740/](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC1839740/). 
 
 Demner-Fushman, Dina, and Jimmy Lin. "Answering clinical questions with knowledge-based and statistical techniques." Computational Linguistics 33.1 (2007): 63-103. [http://www.aclweb.org/anthology/J/J07/J07-1005.pdf](http://www.aclweb.org/anthology/J/J07/J07-1005.pdf).
 

@@ -15,6 +15,8 @@ Tsafnat, G., Glasziou, P., Choong, M. K., Dunn, A., Galgani, F., & Coiera, E. (2
 
 Altman, Douglas G. "Making research articles fit for purpose: structured reporting of key methods and findings." Journal articles that report research findings are cur 23 (2015): 24 [http://www.biomedcentral.com/content/pdf/s13063-015-0575-7.pdf](http://www.biomedcentral.com/content/pdf/s13063-015-0575-7.pdf). 
 
+Julian Elliott, Ida Sim, Jessica Thomas, Nancy Owens, Gordon Dooley, Jacob Riis, Byron Wallace, James Thomas, Anna Noel-Storr, Gabriel Rada, Caroline Struthers, Tracey Howe, Harriet MacLehose, Linn Brandt, Ilkka Kunnamo, Chris Mavergames. #CochraneTech: technology and the future of systematic reviews[editorial]. Cochrane Database of Systematic Reviews 2014;(9): 10.1002/14651858.ED000091 [http://www.cochranelibrary.com/editorial/10.1002/14651858.ED000091](http://www.cochranelibrary.com/editorial/10.1002/14651858.ED000091)
+
 O’Mara-Eves, Alison, et al. "Using text mining for study identification in systematic reviews: a systematic review of current approaches." Systematic reviews 4.1 (2015): 5. [http://www.biomedcentral.com/content/pdf/2046-4053-4-5.pdf](http://www.biomedcentral.com/content/pdf/2046-4053-4-5.pdf). 
 
 Jonnalagadda, Siddhartha R., Pawan Goyal, and Mark D. Huffman. "Automating data extraction in systematic reviews: a systematic review." Systematic reviews 4.1 (2015): 78. [http://www.biomedcentral.com/content/pdf/s13643-015-0066-7.pdf](http://www.biomedcentral.com/content/pdf/s13643-015-0066-7.pdf).

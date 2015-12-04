@@ -69,7 +69,7 @@ Madian Khabsa, Ahmed Elmagarmid, Ihab Ilyas, Hossam Hammady and Mourad Ouzzani. 
 
 Nguyen, An T., Byron C. Wallace, and Matthew Lease. "Combining Crowd and Expert Labels using Decision Theoretic Active Learning." Proceedings of the 3rd AAAI Conference on Human Computation (HCOMP). 2015.[https://www.ischool.utexas.edu/~ml/papers/nguyen-hcomp15.pdf](https://www.ischool.utexas.edu/~ml/papers/nguyen-hcomp15.pdf).
 
-
+Moosavi S, Rastegar M, Liu H, Jonnalagadda S. Towards Transforming Expert-based Content to Evidence-based Content. AMIA Clinical Research Informatics Summit 2014. PMCID: PMC4419763
 
 ### Data Extraction, Sentence Classification and Related
 
@@ -107,6 +107,17 @@ Hassanzadeh, Hamed, Tudor Groza, and Jane Hunter. "Identifying scientific artefa
 
 Xu, Rong, et al. "Investigation of unsupervised pattern learning techniques for bootstrap construction of a medical treatment lexicon." Proceedings of the workshop on current trends in biomedical natural language processing. Association for Computational Linguistics, 2009. [http://www.aclweb.org/anthology/W/W09/W09-1308.pdf](http://www.aclweb.org/anthology/W/W09/W09-1308.pdf). 
 
+Morid MA, Jonnalagadda SR, Fiszman M, Raja K, Del Fiol G. Classification of Clinically Useful Sentences in MEDLINE. AMIA ... Annual Symposium proceedings / AMIA Symposium. AMIA Symposium. 2015.
+
+Jonnalagadda SR, Moosavinasab S, Nath C, Li D, Chute CG, Liu H. An Automated Approach for Ranking Journals to Help in Clinician Decision Support. AMIA ... Annual Symposium proceedings / AMIA Symposium. AMIA Symposium. 2014. PMCID: PMC4420004
+
+Mishra R, Del Fiol G, Kilicoglu H, Jonnalagadda S, Fiszman M. Automatically Extracting Clinically Useful Sentences from UpToDate to Support Clinicians’ Information Needs. AMIA Annual Symposium 2013. PMCID: PMC3900230
+
+Jonnalagadda S, Del Fiol G, Medlin R, Weir C, Fiszman M, Mostafa J, Liu H. Automatically Extracting Sentences from Medline Citations to Support Clinicians’ Information Needs. Journal of American Medical Informatics Association. 2013; 20:995-1000 Published Online First: 25 October 2012 doi:10.1136/amiajnl-2012-001347 [Editor’s Choice]. PMCID: PMC3756259
+
+Jonnalagadda SR, Moosavinasab S, Nath C, Li D, Chute CG, Liu H. An Automated Approach for Ranking Journals to Help in Clinician Decision Support. AMIA ... Annual Symposium proceedings / AMIA Symposium. AMIA Symposium. 2014. PMCID: PMC4420004
+
+
 ### Question Answering (and Related)
 
 Sarker, Abeed, Diego Mollá, and Cécile Paris. "Automatic evidence quality prediction to support evidence-based decision making." Artificial intelligence in medicine (2015). [http://www.sciencedirect.com/science/article/pii/S093336571500041X](http://www.sciencedirect.com/science/article/pii/S093336571500041X). 
@@ -116,6 +127,9 @@ Mollá, Diego, and Maria Elena Santiago-Martinez. "Development of a corpus for e
 Huang, Xiaoli, Jimmy Lin, and Dina Demner-Fushman. "Evaluation of PICO as a knowledge representation for clinical questions." AMIA annual symposium proceedings. Vol. 2006. American Medical Informatics Association, 2006. [http://www.ncbi.nlm.nih.gov/pmc/articles/PMC1839740/](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC1839740/). 
 
 Demner-Fushman, Dina, and Jimmy Lin. "Answering clinical questions with knowledge-based and statistical techniques." Computational Linguistics 33.1 (2007): 63-103. [http://www.aclweb.org/anthology/J/J07/J07-1005.pdf](http://www.aclweb.org/anthology/J/J07/J07-1005.pdf).
+
+Del Fiol G, Mostafa J, Pu D, Medlin R, Slager S, Jonnalagadda S, Weir CR. Formative evaluation of a patient-specific clinical knowledge summarization tool. International Journal of Medical Informatics. 2015; Accepted for publication
+
 
 ### Synthesis 
 

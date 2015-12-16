@@ -117,6 +117,7 @@ Jonnalagadda S, Del Fiol G, Medlin R, Weir C, Fiszman M, Mostafa J, Liu H. Autom
 
 Jonnalagadda SR, Moosavinasab S, Nath C, Li D, Chute CG, Liu H. An Automated Approach for Ranking Journals to Help in Clinician Decision Support. AMIA ... Annual Symposium proceedings / AMIA Symposium. AMIA Symposium. 2014. PMCID: PMC4420004
 
+I. Amini, D. Martinez and D. Mollá. Overview of the ALTA 2012 Shared Task (2012). Proceedings of the 2012 Australasian Language Technology Workshop (ALTA 2012), Dunedin, New Zealand. http://www.alta.asn.au/events/alta2012/proceedings/pdf/U12-1017.pdf [PIBOSO sentence classification]
 
 ### Question Answering (and Related)
 

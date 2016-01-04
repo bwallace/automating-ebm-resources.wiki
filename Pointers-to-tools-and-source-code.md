@@ -16,6 +16,11 @@ source code [https://github.com/ijmarshall/robotreviewer/](https://github.com/ij
 
 A tool for automated risk of bias assessment from full-text articles. 
 
+### Systematic Review Assistant (SRA)
+[http://www.datamining.org.uk/sysreview.html](http://www.datamining.org.uk/sysreview.html)
+
+A prototype for automated risk of bias assessment from full-text articles. 
+
 ### SRDR 
 [http://srdr.ahrq.gov/](http://srdr.ahrq.gov/). 
 

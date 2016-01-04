@@ -79,6 +79,8 @@ Iain J. Marshall, Joël Kuiper, and Byron C. Wallace. "Automating risk of bias a
 
 Kuiper, J., Marshall, I. J., Wallace, B. C., & Swertz, M. A. (2014). Spá: A web-based viewer for text mining in evidence based medicine. In Machine Learning and Knowledge Discovery in Databases (pp. 452-455). Springer Berlin Heidelberg. [http://byron.ischool.utexas.edu/static/articles/spa.pdf](http://byron.ischool.utexas.edu/static/articles/spa.pdf). 
 
+Millard, L. A., Flach, P. A., & Higgins, J. P. (2015). Machine learning to assist risk-of-bias assessments in systematic reviews. International journal of epidemiology, dyv306. [http://ije.oxfordjournals.org/content/early/2015/12/08/ije.dyv306.full](http://ije.oxfordjournals.org/content/early/2015/12/08/ije.dyv306.full)
+
 Trenta, Antonio, Anthony Hunter, and Sebastian Riedel. "Extraction of evidence tables from abstracts of randomized clinical trials using a maximum entropy classifier and global constraints." arXiv preprint arXiv:1509.05209 (2015). [http://arxiv.org/pdf/1509.05209.pdf](http://arxiv.org/pdf/1509.05209.pdf)
 
 Hara, Kazuo, and Yuji Matsumoto. "Extracting clinical trial design information from MEDLINE abstracts." New Generation Computing 25.3 (2007): 263-275. [http://dx.doi.org/10.1007/s00354-007-0017-5](http://dx.doi.org/10.1007/s00354-007-0017-5)
